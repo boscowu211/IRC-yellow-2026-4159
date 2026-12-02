@@ -4,13 +4,10 @@
 
 package frc.robot;
 
-import static edu.wpi.first.units.Units.Newton;
-
 import org.team4159.commandsv3backport.command3.Command;
 import org.team4159.commandsv3backport.command3.Trigger;
 import org.team4159.commandsv3backport.command3.button.CommandNiDsXboxController;
 
-import edu.wpi.first.wpilibj.RobotController;
 import frc.robot.mechanisms.Arm;
 import frc.robot.mechanisms.Drivetrain;
 

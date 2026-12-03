@@ -49,4 +49,8 @@ public Command driveCommand(CommandNiDsXboxController controller){
     .named("Drive");
     
 }
+public Command autoDriveCommand(double d, double e) {
+    // TODO Auto-generated method stub
+    throw new UnsupportedOperationException("Unimplemented method 'autoDriveCommand'");
+}
 }

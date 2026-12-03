@@ -24,8 +24,7 @@ public class RobotContainer {
   }
 
   public Command getAutonomousCommand() {
-    return Command.noRequirements(coroutine -> System.out.println("No autonomous command configured"))
-      .named("Autonomous Command");
+    return AutoFactory.autoCommand(drivetrain, arm);
   }
   
   private final Drivetrain  drivetrain = new Drivetrain();
